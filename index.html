@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Descargar App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    if (/android/i.test(navigator.userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.misalud.roentgen";
+    } else if (/iphone|ipad|ipod/i.test(navigator.userAgent)) {
+      window.location.href = "https://apps.apple.com/ar/app/roentgen/id1509091008";
+    } else {
+      document.body.innerHTML = "Abra este enlace desde su celular.";
+    }
+  </script>
+</head>
+<body>
+  Redirigiendo a la tienda…
+</body>
+</html>
